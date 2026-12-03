@@ -4,4 +4,12 @@ jobs:
   m:
     runs-on: macos-latest
     steps:
-      - run: echo "mac runner ok" && sw_vers
+      - run: echo "mac ok"
+  w:
+    runs-on: windows-latest
+    steps:
+      - run: echo "win ok"
+  l:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "linux ok"
